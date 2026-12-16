@@ -508,5 +508,57 @@
         "quantity": "q. b."
       }
     ]
+  },
+  {
+    "_id": "rec-10",
+    "title": "Biscotti mais e uvetta",
+    "slug": "biscotti-mais-e-uvetta",
+    "ingredients": [
+      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 50 },
+      {
+        "_id": "ing-1",
+        "name": "raisins",
+        "description": "Uvetta",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-2",
+        "name": "brown-sugar",
+        "description": "Zucchero di canna",
+        "quantity": 17
+      },
+      {
+        "_id": "ing-3",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-4",
+        "name": "corn-flour",
+        "description": "Farina di mais",
+        "quantity": 65
+      },
+      {
+        "_id": "ing-5",
+        "name": "flour",
+        "description": "Farina 00",
+        "quantity": 75
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      }
+    ]
   }
 ]

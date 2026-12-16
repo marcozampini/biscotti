@@ -28,6 +28,7 @@ Gli ingredienti senza peso (lievito, sale, "q. b.") restano in fondo alla ricett
 - Pastafrolla con poco zucchero e poco burro
 - Fogassa sula gradela
 - Pasta brisée
+- Biscotti mais e uvetta
 
 ## Aggiungere una ricetta
 
@@ -35,7 +36,7 @@ Tutte le ricette stanno in [`src/recipes.json`](src/recipes.json). Per aggiunger
 
 ```json
 {
-  "_id": "rec-10",
+  "_id": "rec-11",
   "title": "Biscotti al limone",
   "slug": "biscotti-al-limone",
   "ingredients": [
