@@ -1,5 +1,102 @@
 [
   {
+    "_id": "rec-6",
+    "title": "Biscotti al sesamo",
+    "slug": "biscotti-al-sesamo",
+    "ingredients": [
+      {
+        "_id": "ing-0",
+        "name": "brown-sugar",
+        "description": "Zucchero di canna",
+        "quantity": 60
+      },
+      {
+        "_id": "ing-1",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 100
+      },
+      {
+        "_id": "ing-2",
+        "name": "flour",
+        "description": "Farina",
+        "quantity": 200
+      },
+      {
+        "_id": "ing-3",
+        "name": "water",
+        "description": "Acqua",
+        "quantity": 20
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-2",
+        "name": "sesame-seeds",
+        "description": "Semi di sesamo",
+        "quantity": "q. b."
+      }
+    ]
+  },
+  {
+    "_id": "rec-1",
+    "title": "Biscotti alla nocciola",
+    "slug": "biscotti-alla-nocciola",
+    "ingredients": [
+      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 60 },
+      {
+        "_id": "ing-1",
+        "name": "hazelnuts",
+        "description": "Nocciole o mandorle",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-2",
+        "name": "brown-sugar",
+        "description": "Zucchero di canna",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-3",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 40
+      },
+      {
+        "_id": "ing-4",
+        "name": "flour",
+        "description": "Farina",
+        "quantity": 144
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      }
+    ]
+  },
+  {
     "_id": "rec-0",
     "title": "Biscotti cioccolato e mirtilli",
     "slug": "biscotti-cioccolato-e-mirtilli",
@@ -40,52 +137,6 @@
         "name": "flour",
         "description": "Farina",
         "quantity": 140
-      }
-    ],
-    "ingredientsWithoutWeight": [
-      {
-        "_id": "ingww-0",
-        "name": "yeast",
-        "description": "Lievito",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-1",
-        "name": "salt",
-        "description": "Sale",
-        "quantity": "q. b."
-      }
-    ]
-  },
-  {
-    "_id": "rec-1",
-    "title": "Biscotti alla nocciola",
-    "slug": "biscotti-alla-nocciola",
-    "ingredients": [
-      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 60 },
-      {
-        "_id": "ing-1",
-        "name": "hazelnuts",
-        "description": "Nocciole o mandorle",
-        "quantity": 50
-      },
-      {
-        "_id": "ing-2",
-        "name": "brown-sugar",
-        "description": "Zucchero di canna",
-        "quantity": 50
-      },
-      {
-        "_id": "ing-3",
-        "name": "butter",
-        "description": "Burro",
-        "quantity": 40
-      },
-      {
-        "_id": "ing-4",
-        "name": "flour",
-        "description": "Farina",
-        "quantity": 144
       }
     ],
     "ingredientsWithoutWeight": [
@@ -162,6 +213,58 @@
     ]
   },
   {
+    "_id": "rec-10",
+    "title": "Biscotti mais e uvetta",
+    "slug": "biscotti-mais-e-uvetta",
+    "ingredients": [
+      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 50 },
+      {
+        "_id": "ing-1",
+        "name": "raisins",
+        "description": "Uvetta",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-2",
+        "name": "brown-sugar",
+        "description": "Zucchero di canna",
+        "quantity": 17
+      },
+      {
+        "_id": "ing-3",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-4",
+        "name": "corn-flour",
+        "description": "Farina di mais",
+        "quantity": 65
+      },
+      {
+        "_id": "ing-5",
+        "name": "flour",
+        "description": "Farina 00",
+        "quantity": 75
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      }
+    ]
+  },
+  {
     "_id": "rec-3",
     "title": "Biscotti per le mie bambine (datteri e uvetta)",
     "slug": "biscotti-per-le-mie-bambine-datteri-e-uvetta",
@@ -209,6 +312,109 @@
         "_id": "ingww-1",
         "name": "salt",
         "description": "Sale",
+        "quantity": "q. b."
+      }
+    ]
+  },
+  {
+    "_id": "rec-8",
+    "title": "Fogassa sula gradela",
+    "slug": "fogassa-sula-gradela",
+    "ingredients": [
+      {
+        "_id": "ing-0",
+        "name": "olive-oil",
+        "description": "Olio di oliva",
+        "quantity": 300
+      },
+      {
+        "_id": "ing-1",
+        "name": "white-wine",
+        "description": "Vino bianco",
+        "quantity": 300
+      },
+      {
+        "_id": "ing-2",
+        "name": "brown-sugar",
+        "description": "Zucchero di canna",
+        "quantity": 160
+      },
+      {
+        "_id": "ing-3",
+        "name": "white-flour",
+        "description": "Farina bianca",
+        "quantity": 1000
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-2",
+        "name": "lemon-peel",
+        "description": "Scorza di limone",
+        "quantity": "q. b."
+      }
+    ]
+  },
+  {
+    "_id": "rec-11",
+    "title": "Frolline di Santa Lucia",
+    "slug": "frolline-di-santa-lucia",
+    "ingredients": [
+      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 60 },
+      {
+        "_id": "ing-1",
+        "name": "powdered-sugar",
+        "description": "Zucchero a velo",
+        "quantity": 40
+      },
+      {
+        "_id": "ing-2",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-3",
+        "name": "flour",
+        "description": "Farina 00",
+        "quantity": 140
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-2",
+        "name": "lemon-peel",
+        "description": "Scorza di limone",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-3",
+        "name": "powdered-sugar-topping",
+        "description": "Zucchero a velo per decorare",
         "quantity": "q. b."
       }
     ]
@@ -324,52 +530,34 @@
     ]
   },
   {
-    "_id": "rec-6",
-    "title": "Biscotti al sesamo",
-    "slug": "biscotti-al-sesamo",
+    "_id": "rec-9",
+    "title": "Pasta brisée",
+    "slug": "pasta-brisee",
     "ingredients": [
       {
         "_id": "ing-0",
-        "name": "brown-sugar",
-        "description": "Zucchero di canna",
-        "quantity": 60
+        "name": "white-flour",
+        "description": "Farina 00",
+        "quantity": 220
       },
       {
         "_id": "ing-1",
-        "name": "butter",
-        "description": "Burro",
+        "name": "water",
+        "description": "Acqua",
         "quantity": 100
       },
       {
         "_id": "ing-2",
-        "name": "flour",
-        "description": "Farina",
-        "quantity": 200
-      },
-      {
-        "_id": "ing-3",
-        "name": "water",
-        "description": "Acqua",
-        "quantity": 20
+        "name": "olive-oil",
+        "description": "Olio di oliva",
+        "quantity": 50
       }
     ],
     "ingredientsWithoutWeight": [
       {
         "_id": "ingww-0",
-        "name": "yeast",
-        "description": "Lievito",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-1",
         "name": "salt",
         "description": "Sale",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-2",
-        "name": "sesame-seeds",
-        "description": "Semi di sesamo",
         "quantity": "q. b."
       }
     ]
@@ -421,194 +609,6 @@
         "_id": "ingww-2",
         "name": "lemon-peel",
         "description": "Scorza di limone",
-        "quantity": "q. b."
-      }
-    ]
-  },
-  {
-    "_id": "rec-8",
-    "title": "Fogassa sula gradela",
-    "slug": "fogassa-sula-gradela",
-    "ingredients": [
-      {
-        "_id": "ing-0",
-        "name": "olive-oil",
-        "description": "Olio di oliva",
-        "quantity": 300
-      },
-      {
-        "_id": "ing-1",
-        "name": "white-wine",
-        "description": "Vino bianco",
-        "quantity": 300
-      },
-      {
-        "_id": "ing-2",
-        "name": "brown-sugar",
-        "description": "Zucchero di canna",
-        "quantity": 160
-      },
-      {
-        "_id": "ing-3",
-        "name": "white-flour",
-        "description": "Farina bianca",
-        "quantity": 1000
-      }
-    ],
-    "ingredientsWithoutWeight": [
-      {
-        "_id": "ingww-0",
-        "name": "yeast",
-        "description": "Lievito",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-1",
-        "name": "salt",
-        "description": "Sale",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-2",
-        "name": "lemon-peel",
-        "description": "Scorza di limone",
-        "quantity": "q. b."
-      }
-    ]
-  },
-  {
-    "_id": "rec-9",
-    "title": "Pasta brisée",
-    "slug": "pasta-brisee",
-    "ingredients": [
-      {
-        "_id": "ing-0",
-        "name": "white-flour",
-        "description": "Farina 00",
-        "quantity": 220
-      },
-      {
-        "_id": "ing-1",
-        "name": "water",
-        "description": "Acqua",
-        "quantity": 100
-      },
-      {
-        "_id": "ing-2",
-        "name": "olive-oil",
-        "description": "Olio di oliva",
-        "quantity": 50
-      }
-    ],
-    "ingredientsWithoutWeight": [
-      {
-        "_id": "ingww-0",
-        "name": "salt",
-        "description": "Sale",
-        "quantity": "q. b."
-      }
-    ]
-  },
-  {
-    "_id": "rec-10",
-    "title": "Biscotti mais e uvetta",
-    "slug": "biscotti-mais-e-uvetta",
-    "ingredients": [
-      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 50 },
-      {
-        "_id": "ing-1",
-        "name": "raisins",
-        "description": "Uvetta",
-        "quantity": 50
-      },
-      {
-        "_id": "ing-2",
-        "name": "brown-sugar",
-        "description": "Zucchero di canna",
-        "quantity": 17
-      },
-      {
-        "_id": "ing-3",
-        "name": "butter",
-        "description": "Burro",
-        "quantity": 50
-      },
-      {
-        "_id": "ing-4",
-        "name": "corn-flour",
-        "description": "Farina di mais",
-        "quantity": 65
-      },
-      {
-        "_id": "ing-5",
-        "name": "flour",
-        "description": "Farina 00",
-        "quantity": 75
-      }
-    ],
-    "ingredientsWithoutWeight": [
-      {
-        "_id": "ingww-0",
-        "name": "yeast",
-        "description": "Lievito",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-1",
-        "name": "salt",
-        "description": "Sale",
-        "quantity": "q. b."
-      }
-    ]
-  },
-  {
-    "_id": "rec-11",
-    "title": "Frolline di Santa Lucia",
-    "slug": "frolline-di-santa-lucia",
-    "ingredients": [
-      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 60 },
-      {
-        "_id": "ing-1",
-        "name": "powdered-sugar",
-        "description": "Zucchero a velo",
-        "quantity": 40
-      },
-      {
-        "_id": "ing-2",
-        "name": "butter",
-        "description": "Burro",
-        "quantity": 50
-      },
-      {
-        "_id": "ing-3",
-        "name": "flour",
-        "description": "Farina 00",
-        "quantity": 140
-      }
-    ],
-    "ingredientsWithoutWeight": [
-      {
-        "_id": "ingww-0",
-        "name": "yeast",
-        "description": "Lievito",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-1",
-        "name": "salt",
-        "description": "Sale",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-2",
-        "name": "lemon-peel",
-        "description": "Scorza di limone",
-        "quantity": "q. b."
-      },
-      {
-        "_id": "ingww-3",
-        "name": "powdered-sugar-topping",
-        "description": "Zucchero a velo per decorare",
         "quantity": "q. b."
       }
     ]

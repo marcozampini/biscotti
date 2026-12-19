@@ -18,22 +18,22 @@ Gli ingredienti senza peso (lievito, sale, "q. b.") restano in fondo alla ricett
 
 ## Le ricette
 
-- Biscotti cioccolato e mirtilli
+- Biscotti al sesamo
 - Biscotti alla nocciola
+- Biscotti cioccolato e mirtilli
 - Biscotti cocco e cioccolato
+- Biscotti mais e uvetta
 - Biscotti per le mie bambine (datteri e uvetta)
+- Fogassa sula gradela
+- Frolline di Santa Lucia
 - Gocciole
 - Gocciole di papà
-- Biscotti al sesamo
-- Pastafrolla con poco zucchero e poco burro
-- Fogassa sula gradela
 - Pasta brisée
-- Biscotti mais e uvetta
-- Frolline di Santa Lucia
+- Pastafrolla con poco zucchero e poco burro
 
 ## Aggiungere una ricetta
 
-Tutte le ricette stanno in [`src/recipes.json`](src/recipes.json). Per aggiungerne una basta aggiungere un oggetto all'array: la pagina e il link in home vengono creati automaticamente.
+Tutte le ricette stanno in [`src/recipes.json`](src/recipes.json). Per aggiungerne una basta aggiungere un oggetto all'array, rispettando l'ordine alfabetico dei titoli: la pagina e il link in home vengono creati automaticamente.
 
 ```json
 {
