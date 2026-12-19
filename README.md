@@ -29,6 +29,7 @@ Gli ingredienti senza peso (lievito, sale, "q. b.") restano in fondo alla ricett
 - Fogassa sula gradela
 - Pasta brisée
 - Biscotti mais e uvetta
+- Frolline di Santa Lucia
 
 ## Aggiungere una ricetta
 
@@ -36,7 +37,7 @@ Tutte le ricette stanno in [`src/recipes.json`](src/recipes.json). Per aggiunger
 
 ```json
 {
-  "_id": "rec-11",
+  "_id": "rec-12",
   "title": "Biscotti al limone",
   "slug": "biscotti-al-limone",
   "ingredients": [

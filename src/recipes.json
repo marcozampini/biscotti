@@ -560,5 +560,57 @@
         "quantity": "q. b."
       }
     ]
+  },
+  {
+    "_id": "rec-11",
+    "title": "Frolline di Santa Lucia",
+    "slug": "frolline-di-santa-lucia",
+    "ingredients": [
+      { "_id": "ing-0", "name": "eggs", "description": "Uova", "quantity": 60 },
+      {
+        "_id": "ing-1",
+        "name": "powdered-sugar",
+        "description": "Zucchero a velo",
+        "quantity": 40
+      },
+      {
+        "_id": "ing-2",
+        "name": "butter",
+        "description": "Burro",
+        "quantity": 50
+      },
+      {
+        "_id": "ing-3",
+        "name": "flour",
+        "description": "Farina 00",
+        "quantity": 140
+      }
+    ],
+    "ingredientsWithoutWeight": [
+      {
+        "_id": "ingww-0",
+        "name": "yeast",
+        "description": "Lievito",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-1",
+        "name": "salt",
+        "description": "Sale",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-2",
+        "name": "lemon-peel",
+        "description": "Scorza di limone",
+        "quantity": "q. b."
+      },
+      {
+        "_id": "ingww-3",
+        "name": "powdered-sugar-topping",
+        "description": "Zucchero a velo per decorare",
+        "quantity": "q. b."
+      }
+    ]
   }
 ]
